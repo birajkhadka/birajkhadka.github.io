@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biraj Khadka | Mechanical Engineering PhD</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem 4.5rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .summary {
+      color: var(--text);
+      margin-bottom: 1.5rem;
+      max-width: 720px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.5rem 0.95rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-decoration: none;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .btn:hover {
+      background: #eff6ff;
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      color: #ffffff;
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 1.1rem;
+    }
+
+    .item {
+      margin-bottom: 1.5rem;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .item-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .item-meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .item-org {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 0.45rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+      color: #334155;
+    }
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+
+    .pub-item {
+      padding: 0.9rem 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 0.85rem;
+    }
+
+    .pub-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .skill-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+    }
+
+    .skill-box h3 {
+      font-size: 0.95rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .skill-box p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 2rem 1.1rem; }
+      h1 { font-size: 1.85rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Biraj Khadka</h1>
+      <div class="subtitle">PhD Candidate in Mechanical Engineering &middot; University of Rochester</div>
+      <p class="summary">
+        Mechanical Engineering PhD candidate with expertise in Computational Fluid Dynamics (CFD),
+        Multiphysics Modeling, and Bayesian Data Science. I develop simulation frameworks for complex
+        transport systems and drug delivery modeling within the Central Nervous System (CNS).
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="internship_resume.pdf" target="_blank">Download CV (PDF)</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=-K7sOOUAAAAJ&hl=en" target="_blank">Google Scholar</a>
+        <a class="btn" href="https://www.linkedin.com/in/biraj-khadka-57388817b/" target="_blank">LinkedIn</a>
+        <a class="btn" href="https://github.com/birajkhadka" target="_blank">GitHub</a>
+        <a class="btn" href="mailto:beerazzkhadka12345@gmail.com">Email</a>
+      </div>
+    </header>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Research Assistant</div>
+          <div class="item-meta">Aug 2024 &ndash; Present</div>
+        </div>
+        <div class="item-org">University of Rochester &middot; Rochester, NY</div>
+        <ul>
+          <li>Developed automated data-processing pipelines to extract key information from Particle Tracking Velocimetry (PTV) and line-scan measurements using Butterworth filters and phase averaging in MATLAB.</li>
+          <li>Built a Bayesian inference framework in PyMC to quantify uncertainty in unknown parameters of cerebrospinal fluid (CSF) flow in the CNS, presented at the APS DFD 2025 conference.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Summer Fellowship</div>
+          <div class="item-meta">May 2023 &ndash; Jul 2023</div>
+        </div>
+        <div class="item-org">FOSSEE, IIT Bombay &middot; Mumbai, India</div>
+        <ul>
+          <li>Performed Computational Fluid Dynamics (CFD) simulations of single-phase flow in a stirred tank reactor.</li>
+          <li>Validated normalized radial and tangential velocity profiles against experimental benchmark data.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Mechanical Design Engineer</div>
+          <div class="item-meta">Apr 2021 &ndash; Apr 2022</div>
+        </div>
+        <div class="item-org">National Innovation Center &middot; Kirtipur, Nepal</div>
+        <ul>
+          <li>Designed and developed a converging-diverging nozzle for a sounding rocket built for the Spaceport America Cup 2021.</li>
+          <li>Conducted external aerodynamics simulations and structural bulkhead analysis in ANSYS.</li>
+          <li>Prepared solid propellant grain and fabricated fiberglass-resin composite layers for the rocket airframe.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Publications &amp; Presentations</h2>
+
+      <div class="pub-item">
+        <div class="pub-tag">Conference Presentation &middot; 2025</div>
+        <div>
+          <strong>Khadka, B.</strong>, Gan, Y., &amp; Shang, J. "Bayesian Inference for Parameter Estimation in Perivascular Cerebrospinal Fluid Flow."
+          <em>APS Division of Fluid Dynamics Annual Meeting 2025</em>.
+        </div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-tag">Journal Paper &middot; 2023</div>
+        <div>
+          <strong>Khadka, B.</strong>, Lohani, B., Thapa, A., Parajuli, B., &amp; Adhikari, N. "Flow physics of air pollutants dispersion: A case study in an urban street canyon in Baghbazar, Kathmandu."
+          <em>Advances in Engineering and Technology</em>.
+        </div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-tag">Conference Presentation &middot; 2022</div>
+        <div>
+          Dhital, N., Dhungana, G., <strong>Khadka, B.</strong>, &amp; Gaihre, A. "A Feasibility Study of Dream Chaser Landing in an airport in Nepal."
+          <em>Nepal Academy of Science and Technology Conference</em>.
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Bayesian Hierarchical Modeling of Streaming Data (STAT 223 Capstone)</div>
+          <div class="item-meta">Jan 2025 &ndash; May 2025</div>
+        </div>
+        <ul>
+          <li>Implemented a hierarchical model with Gamma, Exponential, and Poisson distributions to infer population-level parameters.</li>
+          <li>Evaluated model reliability through convergence diagnostics and proposal variance tuning in RMarkdown, translating posterior distributions into clear takeaways for non-technical stakeholders.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Numerical Study of Air Pollutants in an Urban Street Canyon</div>
+          <div class="item-meta">Aug 2022 &ndash; Apr 2023</div>
+        </div>
+        <ul>
+          <li>Developed a custom C++ solver and validated the turbulence model against experimental CODASC data.</li>
+          <li>Applied the validated model to study pollutant dispersion in a street canyon in Bagbazar, Kathmandu.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Feasibility Study of Dream Chaser Landing in GBIA using GNSS</div>
+          <div class="item-meta">Oct 2021 &ndash; Jun 2022</div>
+        </div>
+        <ul>
+          <li>Applied Model-Based Systems Engineering (MBSE) for stakeholder analysis, requirements elicitation, functional analysis, and design synthesis.</li>
+          <li>Analyzed re-entry trajectory optimization, terminal area energy management, and final approach phases based on NASA Space Shuttle data.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Programming</h3>
+          <p>C++, Python (NumPy, SciPy, Pandas, PyMC), R, MATLAB, LaTeX</p>
+        </div>
+        <div class="skill-box">
+          <h3>Platforms &amp; CFD</h3>
+          <p>Linux (Ubuntu), OpenFOAM, COMSOL, ANSYS</p>
+        </div>
+        <div class="skill-box">
+          <h3>Tools &amp; Design</h3>
+          <p>Git, CATIA V5, Inkscape, Technical Reports &amp; Presentations</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">PhD in Mechanical Engineering</div>
+          <div class="item-meta">Aug 2024 &ndash; Present</div>
+        </div>
+        <div class="item-org">University of Rochester &middot; New York, USA</div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Biraj Khadka
+    </footer>
+  </div>
+</body>
+</html>
